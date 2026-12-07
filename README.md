@@ -12,6 +12,7 @@ AYN Thor 같은 듀얼 스크린 안드로이드 휴대용 게임기에 맞춰 �
 
 **저전력, 고성능**
 - 앱과 드라이버 모두 최적화 작업을 거쳐, 같은 게임을 더 적은 전력으로 더 빠르게 돌리는 것을 목표로 만들었습니다.
+- 이 최적화는 스냅드래곤 8 Gen 2에서 가장 큰 효율을 볼 수 있습니다.
 - 전원 모드를 두 가지로 나눴습니다.
   - **최고:** 가장 높은 속도. 무거운 게임용입니다.
   - **절약:** 발열과 전력 소모를 줄입니다. 30·60fps로 고정된 게임에 알맞습니다.
@@ -100,6 +101,7 @@ It is tuned for dual-screen Android handhelds such as the AYN Thor: the TV image
 
 **Low power, high performance**
 - Both the app and the driver went through optimization work, aiming to run the same game faster on less power.
+- These optimizations give the biggest gains on the Snapdragon 8 Gen 2.
 - Two power modes:
   - **Max:** the highest speed, for demanding games.
   - **Saving:** less heat and power, for games capped at 30 or 60 fps.
@@ -188,6 +190,7 @@ AYN Thor のようなデュアルスクリーンの Android 携帯ゲーム機�
 
 **低消費電力・高性能**
 - アプリとドライバーの両方を最適化し、同じゲームをより少ない電力でより速く動かすことを目指しています。
+- この最適化は Snapdragon 8 Gen 2 で最も大きな効果が得られます。
 - 電源モードは 2 種類です。
   - **最高:** 最も高い速度。重いゲーム向けです。
   - **省電力:** 発熱と消費電力を抑えます。30・60fps 固定のゲーム向けです。
@@ -276,6 +279,7 @@ Cemu Bones là trình giả lập Android dựa trên trình giả lập Wii U [
 
 **Tiết kiệm điện, hiệu năng cao**
 - Cả ứng dụng và driver đều đã được tối ưu, hướng tới chạy cùng một game nhanh hơn với ít điện năng hơn.
+- Các tối ưu này mang lại hiệu quả lớn nhất trên Snapdragon 8 Gen 2.
 - Hai chế độ năng lượng:
   - **Tối đa:** tốc độ cao nhất, cho các game nặng.
   - **Tiết kiệm:** ít nóng và ít điện hơn, cho các game giới hạn 30 hoặc 60 fps.

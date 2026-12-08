@@ -7,6 +7,7 @@
 
 Cemu Bones는 Wii U 에뮬레이터 [Cemu](https://github.com/cemu-project/Cemu)를 바탕으로 만든 안드로이드용 에뮬레이터입니다.
 AYN Thor 같은 듀얼 스크린 안드로이드 휴대용 게임기에 맞춰 다듬었습니다. 위 화면에는 TV 화면, 아래 화면에는 게임패드 화면이 나옵니다.
+태블릿이나 폴드처럼 화면이 하나인 기기에서도 한 화면에 TV 화면과 게임패드 화면을 나눠 띄울 수 있습니다.
 
 ### 왜 Cemu Bones인가
 
@@ -36,6 +37,14 @@ AYN Thor 같은 듀얼 스크린 안드로이드 휴대용 게임기에 맞춰 �
 **업스케일링**
 - AMD FSR 1, Snapdragon GSR, Snapdragon GSR EdgeDir 업스케일 필터를 지원합니다.
 - FSR/GSR 선명도도 조절할 수 있습니다.
+
+**태블릿·폴드 등 한 화면 기기에서도 두 화면 (0.98)**
+- 화면이 하나인 기기에서는 한 화면에 TV 화면과 GamePad 화면을 함께 띄웁니다.
+- GamePad 화면 위치를 위 / 아래 / 왼쪽 / 오른쪽 중에서 고를 수 있습니다. 게임 메뉴에서 바로 바꿀 수 있습니다.
+- 두 화면 사이의 막대를 끌어서 크기를 조절합니다. 한쪽이 커지는 만큼 다른 쪽이 작아지고, 두 번 탭하면 반반으로 돌아갑니다.
+- 화면 전체를 왼쪽이나 오른쪽으로 90도 돌릴 수 있습니다. 세로로 들고 위아래로 두 화면을 띄울 수 있습니다.
+- 컨트롤러 없이도 화면 입력 오버레이가 표시되고 편집됩니다.
+- 폴드를 접거나 펼쳐도 게임이 꺼지지 않습니다.
 
 **게임 중 메뉴와 성능 표시**
 - 게임 중 아래 화면 빈 공간에 메뉴가 뜹니다. 여기서 프레임 생성, 전원 모드, 화면 바꾸기, 게임 메뉴를 바로 다룹니다.
@@ -96,6 +105,7 @@ Cemu 개발자들과 Mesa, lsfg-vk, Eden 프로젝트에 감사드립니다.
 
 Cemu Bones is an Android emulator based on the Wii U emulator [Cemu](https://github.com/cemu-project/Cemu).
 It is tuned for dual-screen Android handhelds such as the AYN Thor: the TV image goes to the top screen and the GamePad image to the bottom screen.
+On single-display devices such as tablets and foldables, both images can share one screen.
 
 ### Why Cemu Bones
 
@@ -125,6 +135,14 @@ It is tuned for dual-screen Android handhelds such as the AYN Thor: the TV image
 **Upscaling**
 - AMD FSR 1, Snapdragon GSR and Snapdragon GSR EdgeDir upscale filters.
 - Adjustable FSR/GSR sharpness.
+
+**Both screens on tablets, foldables and other single-display devices (0.98)**
+- On a device with one display, the TV and GamePad images share the screen.
+- Place the GamePad image above, below, left or right of the TV image, also from the in-game menu.
+- Drag the bar between the two images to resize them; double tap it to split evenly.
+- Rotate the whole game screen 90° left or right, to stack both images on an upright screen.
+- The on-screen input overlay shows and can be edited without a controller set up.
+- Folding or unfolding the device does not stop the game.
 
 **In-game menu and performance display**
 - While playing, a menu appears in the free space of the bottom screen: frame generation, power mode, swap screens and the game menu.
@@ -185,6 +203,7 @@ Thanks to the Cemu developers and the Mesa, lsfg-vk and Eden projects.
 
 Cemu Bones は、Wii U エミュレーター [Cemu](https://github.com/cemu-project/Cemu) をもとにした Android 用エミュレーターです。
 AYN Thor のようなデュアルスクリーンの Android 携帯ゲーム機向けに調整しています。上の画面に TV の映像、下の画面に GamePad の映像を表示します。
+タブレットや折りたたみスマホのように画面が1つの機器でも、1つの画面に TV と GamePad の映像を並べて表示できます。
 
 ### Cemu Bones の特長
 
@@ -214,6 +233,14 @@ AYN Thor のようなデュアルスクリーンの Android 携帯ゲーム機�
 **アップスケーリング**
 - AMD FSR 1、Snapdragon GSR、Snapdragon GSR EdgeDir のアップスケールフィルターに対応しています。
 - FSR/GSR のシャープネスも調整できます。
+
+**タブレット・折りたたみなど画面が1つの機器でも2画面 (0.98)**
+- 画面が1つの機器では、1つの画面に TV と GamePad の映像を一緒に表示します。
+- GamePad の映像の位置を上 / 下 / 左 / 右から選べます。ゲーム中のメニューからもすぐ変えられます。
+- 2つの映像の間のバーをドラッグして大きさを調整します。片方が大きくなった分もう片方が小さくなり、ダブルタップで半分ずつに戻ります。
+- ゲーム画面全体を左右に90度回転できます。縦に持って上下に2つの映像を表示できます。
+- コントローラーがなくても、画面上の入力オーバーレイが表示され、編集できます。
+- 折りたたみ機を折ったり開いたりしてもゲームが終了しません。
 
 **ゲーム中のメニューとパフォーマンス表示**
 - ゲーム中、下の画面の空きスペースにメニューが表示されます。フレーム生成、電源モード、画面の入れ替え、ゲームメニューをすぐに操作できます。
@@ -274,6 +301,7 @@ Cemu の開発者の皆さん、そして Mesa、lsfg-vk、Eden の各プロジ�
 
 Cemu Bones là trình giả lập Android dựa trên trình giả lập Wii U [Cemu](https://github.com/cemu-project/Cemu).
 Ứng dụng được tinh chỉnh cho các máy chơi game cầm tay Android hai màn hình như AYN Thor: hình ảnh TV hiển thị ở màn hình trên, hình ảnh GamePad ở màn hình dưới.
+Trên thiết bị một màn hình như máy tính bảng hay điện thoại gập, cả hai hình có thể hiển thị chung trên một màn hình.
 
 ### Vì sao chọn Cemu Bones
 
@@ -303,6 +331,14 @@ Cemu Bones là trình giả lập Android dựa trên trình giả lập Wii U [
 **Upscaling**
 - Hỗ trợ các bộ lọc upscale AMD FSR 1, Snapdragon GSR và Snapdragon GSR EdgeDir.
 - Có thể chỉnh độ sắc nét FSR/GSR.
+
+**Hai màn hình trên máy tính bảng, điện thoại gập và thiết bị một màn hình (0.98)**
+- Trên thiết bị một màn hình, hình TV và hình GamePad hiển thị chung trên một màn hình.
+- Chọn vị trí hình GamePad: trên / dưới / trái / phải hình TV, đổi được ngay trong menu game.
+- Kéo thanh giữa hai hình để đổi kích thước: hình này to lên thì hình kia nhỏ đi; chạm hai lần để chia đôi lại.
+- Xoay toàn bộ màn hình game 90° sang trái hoặc phải để xếp hai hình trên dưới khi cầm máy theo chiều dọc.
+- Lớp phủ điều khiển trên màn hình hiển thị và chỉnh sửa được mà không cần thiết lập tay cầm.
+- Gập hoặc mở máy gập không làm tắt game.
 
 **Menu trong game và hiển thị hiệu năng**
 - Khi chơi, một menu hiện ở khoảng trống của màn hình dưới: tạo khung hình, chế độ năng lượng, đổi màn hình và menu game.

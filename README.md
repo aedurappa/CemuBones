@@ -63,6 +63,21 @@ AYN Thor 같은 듀얼 스크린 안드로이드 휴대용 게임기에 맞춰 �
 **앱 업데이트**
 - 홈 화면의 업데이트 버튼으로 이 저장소에 올라온 새 버전을 받아 바로 설치합니다.
 
+### 성능 팁: 전원 모드는 한 단계씩 올리세요
+
+대부분의 게임은 **토르 Standard 모드 + Bones 절약 모드**만으로도 전력을 아끼면서 최고의 성능이 나옵니다. 이 조합으로 시작하세요.
+
+프레임이 만족스럽지 않으면 아래 순서로 한 단계씩만 올립니다.
+
+1. **토르 Standard + Bones 절약** (기본, 대부분의 게임)
+2. **토르 Standard + Bones 최고**: Bones를 최고 모드로 바꿉니다.
+3. **토르 Performance + Bones 최고**: 그래도 부족하면 토르를 Performance 모드로 바꿉니다.
+4. **토르 High Performance + Bones 최고**: 마지막 단계입니다.
+
+- Bones 전원 모드는 설정 › 성능 › 전원 모드에서 바꿉니다.
+- 아래 단계로 갈수록 발열과 배터리 소모가 늘어나니, 필요한 만큼만 올리는 것이 좋습니다.
+- 토르가 아닌 기기에서는 기기의 성능 모드를 같은 순서로 올리면 됩니다.
+
 ### 필요한 환경
 
 | | 앱 (Cemu Bones) | Bones Driver |
@@ -160,6 +175,21 @@ On single-display devices such as tablets and foldables, both images can share o
 
 **App updates**
 - The Update button on the home screen downloads and installs new versions from this repository.
+
+### Performance tip: raise power modes one step at a time
+
+Most games run at their best while saving power with just **Thor Standard mode + Bones Saving mode**. Start with this combination.
+
+If the frame rate is not good enough, go up one step at a time in this order.
+
+1. **Thor Standard + Bones Saving** (default, most games)
+2. **Thor Standard + Bones Max**: switch Bones to Max.
+3. **Thor Performance + Bones Max**: if it is still not enough, switch the Thor to Performance.
+4. **Thor High Performance + Bones Max**: the last step.
+
+- Change the Bones power mode in Settings › Performance › Power mode.
+- Each step adds heat and battery drain, so only go as far as you need.
+- On devices other than the Thor, raise the device's own performance mode in the same order.
 
 ### Requirements
 
@@ -259,6 +289,21 @@ AYN Thor のようなデュアルスクリーンの Android 携帯ゲーム機�
 **アプリの更新**
 - ホーム画面の更新ボタンから、このリポジトリに公開された新しいバージョンをダウンロードしてインストールします。
 
+### パフォーマンスのコツ：電源モードは 1 段階ずつ上げる
+
+ほとんどのゲームは **Thor の Standard モード + Bones の省電力モード** だけで、電力を抑えながら最高の性能が出ます。まずはこの組み合わせから始めてください。
+
+フレームレートに満足できない場合は、次の順番で 1 段階ずつ上げます。
+
+1. **Thor Standard + Bones 省電力**（基本、ほとんどのゲーム）
+2. **Thor Standard + Bones 最高**：Bones を最高モードに切り替えます。
+3. **Thor Performance + Bones 最高**：それでも足りなければ、Thor を Performance モードにします。
+4. **Thor High Performance + Bones 最高**：最後の段階です。
+
+- Bones の電源モードは 設定 › 性能 › 電源モード で切り替えます。
+- 段階を上げるほど発熱とバッテリー消費が増えるので、必要なところまでにしてください。
+- Thor 以外の端末では、端末のパフォーマンスモードを同じ順番で上げてください。
+
 ### 動作環境
 
 | | アプリ (Cemu Bones) | Bones Driver |
@@ -356,6 +401,21 @@ Trên thiết bị một màn hình như máy tính bảng hay điện thoại g
 
 **Cập nhật ứng dụng**
 - Nút Cập nhật trên màn hình chính tải và cài đặt phiên bản mới từ kho này.
+
+### Mẹo hiệu năng: tăng chế độ năng lượng từng bước một
+
+Hầu hết game đều chạy tốt nhất mà vẫn tiết kiệm điện chỉ với **Thor ở chế độ Standard + Bones ở chế độ Tiết kiệm**. Hãy bắt đầu với tổ hợp này.
+
+Nếu khung hình chưa như ý, hãy tăng từng bước theo thứ tự sau.
+
+1. **Thor Standard + Bones Tiết kiệm** (mặc định, hầu hết game)
+2. **Thor Standard + Bones Tối đa**: chuyển Bones sang chế độ Tối đa.
+3. **Thor Performance + Bones Tối đa**: nếu vẫn chưa đủ, chuyển Thor sang chế độ Performance.
+4. **Thor High Performance + Bones Tối đa**: bước cuối cùng.
+
+- Đổi chế độ năng lượng của Bones trong Cài đặt › Hiệu năng › Chế độ năng lượng.
+- Càng lên bước sau, máy càng nóng và tốn pin hơn, nên chỉ tăng đến mức cần thiết.
+- Với máy khác ngoài Thor, hãy tăng chế độ hiệu năng của máy theo cùng thứ tự.
 
 ### Yêu cầu
 
